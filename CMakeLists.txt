@@ -104,7 +104,7 @@ if (NOT MSVC)
 endif()
 
 if (NOT EMSCRIPTEN)
-	install(TARGETS basisu DESTINATION bin)
+	#install(TARGETS basisu DESTINATION bin)
 	
 	if (UNIX)
 		if (CMAKE_BUILD_TYPE STREQUAL Release)
