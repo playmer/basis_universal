@@ -1,6 +1,6 @@
 project(basisu)
 
-cmake_minimum_required(VERSION 3.0)
+cmake_minimum_required(VERSION 3.5)
 option(BUILD_X64 "build 64-bit" TRUE)
 option(STATIC "static linking" FALSE)
 option(BASISU_NO_ITERATOR_DEBUG_LEVEL "Tells us if basisu should set the iterator debug level itself. Leave false for basisu to set it." FALSE)
